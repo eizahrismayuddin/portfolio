@@ -5,6 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Eizah Risma | Portfolio</title>
 <link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/projects.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 </head>
 <body>
 <div class="bar"><nav class="wrap"><a href="#Home"><b>eizahrisma</b></a>
@@ -13,14 +15,43 @@
 <main class="wrap">
 <section id="Home" class="hero">
   <div>
-    <div class="tags"><span>html</span><span>css</span><span>javascript</span></div>
-    <div class="intro"><div class="face"><span>Your photo</span><img src="assets/images/profilepic.jpg" alt="Photo of Your Name" onerror="this.remove()"></div>
+<div class="tags">
+    <!-- Programming Languages -->
+    <span>HTML</span>
+    <span>CSS</span>
+    <span>JavaScript</span>
+    <span>C#</span>
+    <span>Python</span>
+    <span>SQL</span>
+    <span>DAX</span>
+    <span>Power Query (M)</span>
+
+    <!-- Frameworks & Development -->
+    <span>.NET</span>
+    <span>Dapper</span>
+    <span>GraphQL</span>
+    <span>Flutter</span>
+
+    <!-- Database & Cloud -->
+    <span>Firebase</span>
+    <span>SQL Server</span>
+    <span>Azure Databricks</span>
+    <span>REST API</span>
+
+    <!-- Microsoft Power Platform -->
+    <span>Power BI</span>
+    <span>Power Automate</span>
+    <span>Power Apps</span>
+    <span>Power Query</span>
+  </div>    
+  <div class="intro"><div class="face"><span>Your photo</span><img src="assets/images/profilepic.jpg" alt="Photo of Your Name" onerror="this.remove()"></div>
     <h1>Hello, I’m<br><em>Eizah.</em></h1></div>
     <p>A developer who turns ideas into impact. I love connecting the dots between data and technology — whether it's building interactive dashboards, automating workflows, or developing applications that solve real-world problems.</p>
-    <a class="btn fill" href="#Contact">Get in touch</a> <a class="btn" href="#About">Learn more</a>
-  </div>
-  <div class="art" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
-</section>
+  <div class="buttons">
+    <a class="btn fill" href="#Contact">Get in touch</a>
+    <a class="btn" href="#About">Learn more</a>
+  </div> </div>
+<img class="art" src="assets/images/typing.svg" alt="Woman in a pink hijab typing on a laptop"></section>
 
 
 <section id="About">
@@ -45,36 +76,49 @@
 <section id="Projects">
   <h2>Things I've made.</h2>
   <p class="soft">A collection of projects I've worked on.</p>
-
   <div class="track" id="track">
-
     <a class="proj" href="projects/project1.html">
-  <div class="shot" style="background-image:url('assets/images/dashboard_page1_dummy.png')">
-    <span class="project-overlay">
-      <strong>Confidential Project</strong>
-      <small>This project uses dummy data and illustrative visuals to protect confidential company information.</small>
-    </span>
-  </div>
-  <p>Project One: Project description</p>`
-</a>
-
+      <div class="shot" style="background-image:url('assets/images/dashboard_page1_dummy.png')"><span class="project-overlay"><strong>Confidential Project</strong><small>This page uses dummy data and illustrative visuals to protect confidential company information.</small></span></div>
+      <div class="info">
+        <h3>Executive Summary Dashboard</h3>
+        <p>A monthly, department-wide view of performance, progress and value creation.</p>
+        <div class="chips"><span>Power BI</span><span>DAX</span><span>Power Query</span></div>
+        <b>View project →</b>
+      </div>
+    </a>
     <a class="proj" href="projects/project2.html">
-      <div class="shot" style="background-image:url('assets/images/resource_page1_dummy.png')"></div>
-      <p>Project Two: Project description</p>
+      <div class="shot" style="background-image:url('assets/images/resource_page1_dummy.png')"><span class="project-overlay"><strong>Confidential Project</strong><small>This page uses dummy data and illustrative visuals to protect confidential company information.</small></span></div>
+      <div class="info">
+        <h3>Resource Control Dashboard</h3>
+        <p>FTE allocation, workforce distribution and talent comparison in one place.</p>
+        <div class="chips"><span>Power BI</span><span>DAX</span><span>Power Query</span></div>
+        <b>View project →</b>
+      </div>
     </a>
-
-    <a class="proj" href="projects/project3.html">
-      <div class="shot" style="background-image:url('assets/images/project3.png')"></div>
-      <p>Project Three: Project description</p>
-    </a>
-
-    <a class="proj" href="projects/project4.html">
-      <div class="shot" style="background-image:url('assets/images/project4.png')"></div>
-      <p>Project Four: Project description</p>
-    </a>
-
+<a class="proj" href="projects/project3.html">
+  <div class="shot" style="background-image:url('assets/images/schedule_1_progress_bar.png')"><span class="project-overlay"><strong>Confidential Project</strong><small>This page uses dummy data and illustrative visuals to protect confidential company information.</small></span></div>
+  <div class="info">
+    <h3>Schedule Delay Forecast Dashboard</h3>
+    <p>Project delay forecasting, risk identification and schedule performance monitoring in one place.</p>
+    <div class="chips"><span>Python</span><span>Databricks</span><span>Data Factory</span><span>Power BI</span></div>
+    <b>View project →</b>
   </div>
-
+</a>
+    </a>
+    <a class="proj" href="projects/project4.html">
+      <div class="shot" style="background-image:url('assets/images/app_1_welcome.png')"><span class="project-overlay"><strong>Confidential Project</strong><small>This page uses dummy data and illustrative visuals to protect confidential company information.</small></span></div>
+      <div class="info">
+        <h3>Power Apps: TP Assignment</h3>
+        <p>Digitalised TP document assignment and approval tracking, streamlining applicant submissions, reviewer assignments and approval status monitoring.</p>
+      <div class="chips">
+    <span>Power Apps</span>
+    <span>Power Automate</span>
+    <span>SharePoint</span>
+      </div>
+        <b>View project →</b>
+      </div>
+    </a>
+  </div>
   <div class="ctrl">
     <button id="prev" aria-label="Previous project">←</button>
     <span id="count">1 / 4 projects</span>
@@ -94,18 +138,28 @@
   </div>
 </section>
 
-<section id="Resume"><div class="box">
-  <h2>Get my <em>resume.</em></h2>
-  <p class="soft">My experience, skills and education in one PDF.</p>
-  <a class="btn fill" href="assets/resume/NurulEizahRisma_Resume_PORTFOLIO.pdf" download>Download resume</a>
-</div></section>
+<section id="Resume" class="finale">
+  <div class="card">
+    <i class="fa-solid fa-file-arrow-down big-icon"></i>
+    <h2>My <em>resume.</em></h2>
+    <p class="soft">Experience, skills and education in one PDF.</p>
+    <div class="actions">
+      <a class="btn fill" href="assets/resume/NurulEizahRisma_Resume_PORTFOLIO.pdf" download>Download</a>
+      <a class="btn" href="assets/resume/NurulEizahRisma_Resume_PORTFOLIO.pdf" target="_blank">Preview</a>
+    </div>
+  </div>
 
-<section id="Contact"><div class="box">
-  <h2>Let’s build something <em>together.</em></h2>
-  <p class="soft">I’m open to new projects and opportunities.</p>
-  <a class="btn fill" href="eizahrismayuddin1@gmail.com">Email me</a>
-</div></section>
-</main>
+  <div class="card" id="Contact">
+    <i class="fa-solid fa-comments big-icon"></i>
+    <h2>Let’s <em>connect.</em></h2>
+    <p class="soft">I’m open to new projects and opportunities.</p>
+    <div class="socials">
+      <a href="https://www.linkedin.com/in/eizah-risma-57082a220" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+      <a href="https://wa.me/60169362444" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+      <a href="mailto:eizahrismayuddin1@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+    </div>
+  </div>
+</section>
 <footer>© 2027 Eizah Risma</footer>
 
 <script src="js/script.js"></script>
